@@ -1,0 +1,7 @@
+You are given an array of integers arr[]. Your task is to find the length of the longest subarray, such that all the elements of the subarray are smaller than or equal to the length of the subarray.
+
+sliding window used
+find max in outerloop
+then in inner loop we try to find if subarray with the max element number exist
+len=j-i+1
+and we compare ans and le3ngth

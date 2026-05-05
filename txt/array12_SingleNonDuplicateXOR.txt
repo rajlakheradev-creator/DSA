@@ -1,0 +1,1 @@
+find xor of all elements then easily you can get elements appeared once

@@ -1,0 +1,6 @@
+first find xor of all elements
+then rfind xor of range(i);
+
+outsidelop do a seperate xor of ans2(range xor one) into n as (0 to n-1 all loops)
+then at last find xor of both outside loop
+f=ans^ans2;

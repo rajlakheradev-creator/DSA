@@ -1,0 +1,3 @@
+if i get number more than prevous then bhi cnt++
+if we get a number less than previous we reset counter
+we make a supercnt where we compare cnt and supercnt

@@ -1,0 +1,4 @@
+first store last element
+then reverse loop until i>0
+then shift everything right 
+after loop swap stored ele into index 0

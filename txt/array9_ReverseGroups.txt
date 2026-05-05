@@ -1,0 +1,3 @@
+reverse first until the d array an then 
+reverse d to n or remaining n-d ele
+reverse whole array

@@ -1,0 +1,9 @@
+first get a cnt and el
+then intialize both zero
+then try to intialize el=arr[i]
+when cnt==0 and also cnt++ do
+
+then if(el==arr[i]) cnt++
+else cnt--
+
+at last retrun el as it is the only majority element remained as beacuse of its majority(more in number)

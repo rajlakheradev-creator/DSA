@@ -1,0 +1,6 @@
+last element is always a leader and first to push back to array
+start reverse traversal from n-2 
+compare the current element with maxright element
+maxright will be last element intialially
+then after we compareit with currentele if current el is largere than maxright
+then we make currentele new maxright and pushback it to ans array

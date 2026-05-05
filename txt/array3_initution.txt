@@ -1,0 +1,11 @@
+array is sorted then yes if not then not
+
+so basically what to is
+
+compare each element with each other and find they are increasing or ascending order or not
+so first we take arr[0] as x and then compare it with others 
+ if it smaller or duplicate than/of arr[i] then good 
+ otherwise array is unsorted return no immediately
+
+ else if arr[0] true for arr[i ]then x=arr[i];
+  and we recursively do the first 3 steps again until we traverse full array

@@ -1,0 +1,6 @@
+first we sum all element ihn a loop
+second we make a map and 
+see is sum==0 if yes then maxlen=i+1;
+see is sum exist in it, if yes then 
+then we update len=i-mp[sum]
+else we store sum and the current index in map

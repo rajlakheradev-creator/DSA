@@ -1,0 +1,5 @@
+first we change whenever we get 0 we replace it with -1
+also we  make freq make and store sum when we get 0 and then count it afterwards
+freq[0]=1 bfore loop
+
+freq[sum]++ at last

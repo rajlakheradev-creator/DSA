@@ -1,0 +1,2 @@
+swap every element by the first element until n;
+then break

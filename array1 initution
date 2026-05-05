@@ -1,0 +1,4 @@
+use loop insert
+then make another loop where we compare each of array elements with first element  and declare it larger
+ and until we find a element larger then it 
+if we find larger elements then we recursively do the same again untill array ends

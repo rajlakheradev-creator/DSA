@@ -1,0 +1,2 @@
+first find largest by array1 initution
+second find second largest by ignoring the first largest and finding largest in whole and it should not be duplicate

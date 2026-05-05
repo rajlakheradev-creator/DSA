@@ -1,0 +1,5 @@
+we swap non zero to forward instead of  zero ones and 
+zero ones do not have to be swapped
+ where pos=0;
+non zero swapped with a pos
+zero ones nothin 

@@ -1,0 +1,9 @@
+first find duplicate
+then remove all duplicate
+and store the real one in other array
+
+store first index[0] in new array and then compare new array last element with existing array current index 
+if diff then store otherwise not stored
+map or set or two pointer
+
+if array[i]!=arr[j] to andar in arr

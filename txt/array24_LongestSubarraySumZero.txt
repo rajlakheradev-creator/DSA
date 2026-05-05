@@ -1,0 +1,7 @@
+first we mp[0]=-1;
+inside loop we do is whenever we get arr[i]==0 we sum -1 else if 1 then 1
+and then check is sum exist if yes then we 
+check   int len = i - mp[sum];
+                maxlen = max(maxlen, len);
+                if no then mp[sum]=i;
+                atlast return

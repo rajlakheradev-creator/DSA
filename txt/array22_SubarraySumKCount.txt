@@ -1,0 +1,3 @@
+we store frequency instead of index
+count no. of times have you seen sum(k)
+we use a freq map and store sum in it every time 

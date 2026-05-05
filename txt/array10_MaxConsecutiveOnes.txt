@@ -1,0 +1,2 @@
+first increase currentcount when find  arr[i]==1 
+then maxcount=max(currentcount,maxcount) inside loop

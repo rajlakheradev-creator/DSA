@@ -1,0 +1,6 @@
+first declare maxisum and sum
+where maxisum is int_min initially and sum is 0
+then we sum all array elements in sum
+then compare with maxisum if more then maxisum
+then maxisum=sum;
+ 

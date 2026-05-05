@@ -1,0 +1,5 @@
+First make a map
+then make a x and a needed
+needed=target-x;
+then try to find that needed exist in map or not and if true return map[needed],x
+if not then add it
