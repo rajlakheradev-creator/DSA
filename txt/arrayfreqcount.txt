@@ -1,0 +1,4 @@
+make a hasmap 
+insert element in insert
+and if exist element then unorderdmap[sum]++;
+and done Map Logic: In C++, unordered_map[key]++ automatically initializes the value to 0 if the key doesn't exist, then adds 1. You don't need the if/else find logic!

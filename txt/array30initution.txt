@@ -1,0 +1,5 @@
+we intiliaze two variables start and end 
+we do sliding window
+start =0 and end=n-1
+we swap start and end as we go 
+and then start++ and end--

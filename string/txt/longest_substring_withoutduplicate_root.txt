@@ -1,0 +1,14 @@
+
+
+fuck above is wrong
+
+we do 2 loop and sliding window 
+if we find s[i]!=s[j] then l++
+else l=0 reset 
+and then
+we find maxlen with comparing l with i-l+1
+
+
+we check len of each string and check does consecutive same char come or not
+if yes then we erase one char and kept one  and use l++ if we erase
+maxlen and we compare with i-l+1

@@ -4,35 +4,31 @@ using namespace std;
 int main() {
     ios::sync_with_stdio(false);
     cin.tie(nullptr);
- int n;
-    cout << "enter count:" << "\n";
-    cin>>n;
+ 
+
     string s;
+    cout << "Enter the string: \n";
+    cin>>s;
+int n = s.length();
     int maxlen=0;
 
-    for (size_t i = 0; i < n; i++)
-    {
-        /* code */
 
-        cin>>s[i];
-
-
-    }
+    
 
 set<char>st;
     int l=0; int i=0;
 
-        while (i>n){
+        while (i<n){
           if (st.find(s[i]) !=st.end())
           {
             /* code */
-            st.erase(s[i]);
+            st.erase(s[l]);
             l++;
         }
         else{
             st.insert(s[i]);
             int compare=i-l+1;
-            maxlen=max(l,compare);
+            maxlen=max(maxlen,compare);
             i++;
           }
         }

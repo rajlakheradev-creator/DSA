@@ -1,0 +1,9 @@
+we have to find a sequence like 1,2,3 
+mean we need a consecutive number sequence 
+the definite thing will be using set or map
+as optimal are both we using set here as used in string que 
+so first thing insert the arr into a set
+then make variable =x inside a loop and define a count too
+then if we find if X+1 exist if yes then curr++ and count++
+and at last we see the longest betweem longest and count 
+return largest at last

@@ -1,0 +1,60 @@
+array = continous memory storing same data type
+ex=>int Arr[4]=[1,2,3,34,4];
+memorylooks like |1|2|3|34|4| no gaps thats why array acces is o(1);
+
+indexing => always 0 based indexing 
+           for last index= n-1;
+           start[0];
+           last[n-1];
+
+Array is passed to function as pointer always
+void func(int arr[], int n );
+
+void func( int *arr ,int n);
+
+
+static array are of fixed size and have less flexibility while vector have dynamic size and flexible also used in dsa various times 
+
+static array have stack memory while vector have heap memory.
+
+ip/op fixed pattern
+int n;
+cin>>n;
+
+vector<int>v;
+for(int i=0;i<n;i++){
+    cin>>v[i];
+}
+
+for(int i;i<n;i++){
+    cout<<v[i]<<" ";
+}
+
+traversal pattern usual=> 
+for(int i=0;i<n;i++){
+
+}
+
+common operations you will do in array problems
+find max/min
+count something
+swap elements
+reverse
+shift/rotate
+two pointers(i,j)
+prefix sum
+sliding window
+
+i represent index
+
+array memory formula(helps in pointer questions later)=> 
+arr[i]= base_address +i * sizeof(int);
+access of array is o(1) thats why
+
+6 patterns of array questions
+find something(max,min,second max);
+rearrange(move zeros,reverse,rotate);
+searching(linear,two sum)
+subarray(sum,longest,sliding window)
+frequency(hashing);
+two pointers

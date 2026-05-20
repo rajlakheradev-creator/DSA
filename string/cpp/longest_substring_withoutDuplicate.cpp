@@ -4,21 +4,19 @@ using namespace std;
 int main() {
     ios::sync_with_stdio(false);
     cin.tie(nullptr);
- int n;
-    cout << "enter count:" << "\n";
-    cin>>n;
+ 
     string s;
+    cin>>s;
+    int n=s.length();
     int l=0;
     int maxlen=0;
 
-    for (size_t i = 0; i < n; i++)
-    {
+
         /* code */
 
-        cin>>s[i];
 
 
-    }
+    
 
 
     

@@ -1,0 +1,8 @@
+fisrt check does it have 4 dots in full string or not
+if 4 dots then valid
+then see does it have all  numbers after or before . is below 255 or not
+if yes then valid
+then seee does any  numbers after or before . has leading zeros or not 
+if no leadingzero then valid
+
+if all true then fully valid

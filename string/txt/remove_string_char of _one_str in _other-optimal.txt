@@ -1,0 +1,4 @@
+remove_string_char of _one_str in other
+first we put the l0ng strng in a set then see does it gives a match to a s2
+if yes we break 
+if not we not found then goes into result

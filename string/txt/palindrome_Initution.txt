@@ -1,0 +1,5 @@
+we do sliding window type 
+l and r intialised to 0 and n-1 respectively
+inside a loop we check does a string[i]==string[r]
+if yes return true
+else false return

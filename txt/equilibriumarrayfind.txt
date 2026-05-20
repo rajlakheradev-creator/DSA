@@ -1,0 +1,6 @@
+find totalsum calculate it
+suppose leftsum=0
+rightsum=0
+in loop find rightsum =totalsum-leftsum;
+in loop check is leftsum==rightsum if yes balance=i;
+leftsum+=arr[i] at last of loop

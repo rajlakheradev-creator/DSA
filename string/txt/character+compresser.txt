@@ -1,0 +1,7 @@
+first do count=1;
+then make a loop see if s[i]==s[i+1]
+if yes count++;
+else ans+=s[i];
+ans+=tostring(count);
+count=1; count reset 
+same process repeat

@@ -13,14 +13,15 @@ int main() {
     {
         cin>>arr[i];
     }
+    
     int i=0;
     
-    int pos= 0;
+    int count= 0;
     while (i<n)
     {
         if(arr[i]!=0){
-            swap(arr[i],arr[pos]);
-         pos++;
+            swap(arr[i],arr[count]);
+         count++;
            
         }
         i++;
